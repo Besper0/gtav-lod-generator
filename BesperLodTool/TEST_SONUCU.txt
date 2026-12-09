@@ -1,0 +1,33 @@
+BESPER LOD TOOL 0.1.8 — TEMA, İKONLAR, AŞAMALI KURULUM
+Tarih: 2026-12-09
+
+Açık/koyu tema; dilin solunda ay/güneş düğmesi; kalıcı ve ayrı tema tercihi.
+Kaynak -> çıktı -> hata filtreleme -> LOD oranları/isteğe bağlı seçenekler.
+Yeni işlem sıfırlaması; sonuç ve hata panellerinin işlem başlayana kadar gizlenmesi.
+Beş opsiyon için fonttan bağımsız çizilmiş vektör ikonları.
+
+ÇALIŞTIRILAN KONTROLLER:
+- 171 akış/tema/kontrast/XAML doğrulaması: aşama atlama engeli, tekrar işlem,
+  önceki yol düzenlenince onay sıfırlama, rapor açma, ilk ekranın gizli sonuçları,
+  iki tema için metin/seçim/buton kontrastı, tema tercihi ve bozuk dosyada geri dönüş.
+- 3038 yerelleştirme doğrulaması: 7 dilde 170 anahtar, yer tutucular, eski raporlar,
+  filtreler, orijinal teknik metinler, tercihlerin korunması ve XAML kaynakları.
+- 7 önceki XAML/dönüştürücü regresyon kontrolü.
+- Windows x64 self-contained uygulama paketi derlendi.
+- DesktopLanguageChecks Windows hedefi için derlendi. Bu test kaynağı gerçek WPF'de
+  dil başlıkları, tema geçişi, ilk ekran, klasör adımları, bozuk YDD ile işlem başlatma
+  ve Yeni işlem sıfırlamasını kontrol eder.
+
+SINIRLAR: Windows etkileşim testleri bu Linux ortamında ÇALIŞTIRILMADI.
+Arayüzün Windows'taki görsel görünümü/tıklamaları ve oyun içi sonuçlar test edilmedi.
+Model üretimi/merge/yönlendirme kodları önceki sürümle karşılaştırıldı ve aynı kaldı;
+önceki geometri testleri bu arayüz sürümünde tekrar çalıştırılmadı.
+
+Platform bağımsız kontroller (proje kökünde):
+dotnet run --project tests/WorkflowChecks/Checks.csproj -- .
+dotnet run --project tests/LocalizationChecks/Checks.csproj -- .
+dotnet run --project tests/DesktopMarkupChecks/Checks.csproj -- tests/DesktopMarkupChecks/v0.1.6_RoutingWindow.xaml.fixture src/Besper.Lod.Desktop/RoutingWindow.xaml
+
+Windows üzerinde:
+dotnet run --project tests/DesktopLanguageChecks/Checks.csproj -r win-x64 -p:BuildInParallel=false
+Test geçici klasörleri kullanır; dil ve tema tercihlerini sonunda geri yükler.

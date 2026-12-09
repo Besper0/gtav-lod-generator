@@ -1,0 +1,31 @@
+BESPER LOD TOOL 0.1.7 — DİL SEÇİMİ
+Tarih: 2026-12-08
+
+Türkçe, İngilizce, Almanca, Fransızca, İtalyanca, İspanyolca ve Rusça.
+161 çeviri anahtarı / dil. Sağ üstte anında dil seçimi ve kalıcı kullanıcı tercihi.
+Ayarlar, hata kuralları, sonuçlar, filtreler ve ayrıntı başlıkları çevrilir.
+Dosyaya özgü teknik mesajlar ve kaynak uyarıları özgün biçiminde korunur.
+Rapor dosyalarının kodları ve CLI dili değiştirilmedi.
+
+2947 yerelleştirme doğrulaması geçti:
+- Yedi dilde eksiksiz anahtarlar, yer tutucular, sayısal biçimlendirme ve XAML kaynakları.
+- Yerelleştirilmiş arama, sabit durum/klasör filtreleri, sadece gerçek hata kopyalama.
+- Teknik metinler/yollar, orijinal kopya uyarısı, ölçülmemiş hata ve merge kapsamı.
+- Dil tercihi kaydetme/okuma; eksik/bozuk/uygunsuz tercih veya çeviri dosyası fallback.
+- Bozuk çeviri yer tutucularının atlanması, yerel çeviri düzenlemeleri.
+- Dil işlemlerinin rapor kayıtlarını/kural dosyasını değiştirmemesi ve eski rapor okuma.
+
+7 XAML/dönüştürücü regresyon kontrolü geçti. Önceki kural penceresi düzeltmesi korunuyor.
+Windows x64 self-contained WPF paketi başarıyla derlendi.
+Çekirdek üretim, High koruması, merge, yönlendirme ve mevcut rapor okuyucu kodlarının
+v0.1.6.1 ile aynı olduğu dosya karşılaştırmasıyla doğrulandı. 3 bağımlılık SHA-256'sı doğrulandı.
+Önceki 194 çekirdek testi bu sürümde yeniden çalıştırılmadı.
+
+SINIRLAR: Windows arayüzü çalıştırılmadı; pencere açma/tıklama veya görsel yerleşim
+testi yapılmadı. Bu sürümde oyun içi ya da yeni gerçek YDD üretim testi yapılmadı.
+
+Kaynak proje kökünde:
+dotnet run --project tests/LocalizationChecks/Checks.csproj -- .
+dotnet run --project tests/DesktopMarkupChecks/Checks.csproj -- tests/DesktopMarkupChecks/v0.1.6_RoutingWindow.xaml.fixture src/Besper.Lod.Desktop/RoutingWindow.xaml
+
+Önceki sürüm test notları: TEST_SONUCU_v0161.txt, TEST_SONUCU_v016.txt.
