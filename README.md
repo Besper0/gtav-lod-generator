@@ -8,7 +8,7 @@
 - Adjusting the rate at which each level is reduced.
 - Setting error tolerance limit up to 100%. **(20% is recommended.)**
 - Models are supported in range of 3-65535 vertices. Otherwise no LODs will be generated. **Unsupported models will appear on error logs.**
-- Ability to merge nearby vertices so **you are not going to face any any tearing**. **(OPTIONAL)**
+- Ability to merge nearby vertices so **you are not going to face any tearing**. **(OPTIONAL)**
 - Hair / Disconnected Surface Mode included. **(OPTIONAL)**
 - Forcing target ratio. **The feature ignores quality safeguards, you can face tearings in result.** **(OPTIONAL)**
 
