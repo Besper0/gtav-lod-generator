@@ -13,10 +13,10 @@
 - Forcing target ratio. **The feature ignores quality safeguards, you can face tearings in result.** **(OPTIONAL)**
 
 # Installation
-1- Download the latest release file,
-2- Extract the folder named BesperLodTool to wherever you want to see,
-3- Run BesperLodTool.exe,
-4- Enjoy the best day of your life as a GTA V modder.
+- Download the latest release file,
+- Extract the folder named BesperLodTool to wherever you want to see,
+- Run BesperLodTool.exe,
+- Enjoy the best day of your life as a GTA V modder.
 
 # Usage
 Just follow what buttons say, you'll figure it out.
