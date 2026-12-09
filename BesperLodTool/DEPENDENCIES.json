@@ -1,0 +1,30 @@
+{
+  "version": "0.1.9",
+  "platform": "Windows x64 / GTA V Legacy / FiveM",
+  "CodeWalker": {
+    "repository": "https://github.com/dexyfex/CodeWalker",
+    "commit": "485d56bec00262ed7fa472261cce7bbc6202b96e"
+  },
+  "meshoptimizer": {
+    "repository": "https://github.com/zeux/meshoptimizer",
+    "tag": "v1.3",
+    "commit": "9e1f07b159d3cb777f1c67ed31fc11fd117986f4",
+    "windows_toolchain": "llvm-mingw 20261117, UCRT x64, static C++ runtime",
+    "windows_build_flags": [
+      "-std=c++11",
+      "-O2",
+      "-shared",
+      "-static",
+      "-static-libgcc",
+      "-static-libstdc++",
+      "-DMESHOPTIMIZER_API=__declspec(dllexport)"
+    ]
+  },
+  "SharpDX": "4.2.0",
+  ".NET-runtime": "8.0.34",
+  "binaries": {
+    "third_party/CodeWalker.Core.dll": "8665cc349cda597d175f2041f9b3a139e49cfc51c896a8dd8104a56d31da3a67",
+    "third_party/native/linux-x64/libmeshoptimizer.so": "4bf022641b11510cf8c2c6f64d6fc7058e9d17c93d354aaa2484598e7264c095",
+    "third_party/native/win-x64/meshoptimizer.dll": "8648e787e29b5a3ad6a850fa2f905d22914201efd76bf4cb004c69dfe93b5298"
+  }
+}
