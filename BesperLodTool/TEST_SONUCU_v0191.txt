@@ -1,0 +1,7 @@
+v0.1.9.1 — Sonuç tablosu düzeltmesi
+İşlem sonunda ve kayıtlı rapor yüklemede ObservableCollection değiştirilirken DeferRefresh kullanılmıyor. DataGrid'in eşzamanlı görünüm sorguları engellenmiyor.
+LOD üretim algoritması değişmedi.
+172 iş akışı/tema/markup kontrolü geçti.
+Windows x64 self-contained publish başarılı.
+WPF regresyon senaryosu eklendi: seçili satır varken 11 sonuçla tabloyu üç kez yeniden doldurma.
+Windows arayüzü bu Linux ortamında çalıştırılamadı; regresyon testi Windows üzerinde çalıştırılmalıdır.

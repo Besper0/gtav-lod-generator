@@ -1,0 +1,14 @@
+Besper LOD Tool v0.1.9 — Test sonuçları
+
+Medium ve Low bağımsız aç/kapat seçenekleri eklendi. Varsayılan ikisi açık.
+Kapalı LOD varsa korunur; yoksa oluşturulmaz. Yeniden üretme, merge ve force yalnızca seçili seviyeye uygulanır.
+Kapalı seviyenin oranı arayüzde pasif; iki seviye kapalıysa başlatma engellenir.
+7 dil güncellendi. CLI --no-medium / --no-low seçenekleri eklendi.
+Kaynakta Medium yokken yalnız Low kaydında CodeWalker'ın list pointer hesabı için yerel yazıcı düzeltmesi eklendi; bağımlılık DLL'si değiştirilmedi.
+
+Doğrulamalar:
+- 261 çekirdek test kontrolü başarılı: gerçek native sadeleştirme, YDD kaydetme/yeniden açma, ayrı seviyeler, kapalı geometri/bayrak/mesafe koruması, yeniden üretme, force ve merge kombinasyonları, Low-only kaynaktan sonraki Medium üretimi.
+- 3101 yerelleştirme kontrolü başarılı.
+- 172 iş akışı/tema/markup kontrolü başarılı.
+- Windows x64 self-contained publish başarılı.
+- Windows WPF etkileşim testleri derlendi; Linux ortamında Windows arayüzü ve GTA/FiveM çalışma testi yapılmadı.
