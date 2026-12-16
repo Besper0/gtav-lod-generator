@@ -1,6 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-  <ItemGroup>
-    <EmbeddedResource Include="Locales/*.json" />
-    <Content Include="Locales/*.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="locales/%(Filename)%(Extension)" />
-  </ItemGroup>
-</Project>
