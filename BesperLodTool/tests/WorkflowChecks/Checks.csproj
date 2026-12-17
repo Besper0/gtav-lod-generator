@@ -1,1 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType></PropertyGroup><ItemGroup><Compile Include="../../src/Besper.Lod.Desktop/SetupFlow.cs" Link="SetupFlow.cs"/><Compile Include="../../src/Besper.Lod.Desktop/ThemePalette.cs" Link="ThemePalette.cs"/></ItemGroup></Project>
